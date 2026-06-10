@@ -1,0 +1,53 @@
+Index.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>INSERIR TITULO DA ABA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabecalho">
+<h1>INSERIR TÍTULO</h1>
+</header>
+
+<main class="conteudo-principal">
+<section class="card-informativo">
+<p>INSERIR TEXTO</p>
+<button id="btnInterativo" class="btn-primario">INSERIR TEXTO BOTAO</button>
+</section>
+</main>
+
+<footer class="rodape">
+<p>&copy; INSERIR RODAPÉ EX: DESENVOLVIDO POR PRINCESA</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
+/* Central de Variáveis - Facilita a manutenção e garante consistência */
+:root {
+    --verde-agrinho: #2ecc71;
+    --verde-escuro: #27ae60;
+    --amarelo-destaque: #f1c40f;
+    --cor-texto-escuro: #754a11;
+    --branco-puro: #ffffff;
+    --sombra-suave: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Reset Global - Garante que o site comece do zero em qualquer navegador */
+* {
+    margin: 10;
+    padding: 10;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--cor-texto-escuro);
+    line-height: 1.6;
+    background-color: var(--verde-escuro);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
